@@ -1,4 +1,5 @@
-#Capa
+# Capa
+<img width="1058" height="883" alt="Captura de tela 2025-09-04 212426" src="https://github.com/user-attachments/assets/f5a29746-815d-452a-b34a-f06684568369" />
 
 # Filmes Pimenta 🌶️
 
@@ -66,7 +67,7 @@ A chave é **obrigatória** para que o aplicativo possa buscar os dados dos film
     -   Na pasta raiz do projeto, crie um arquivo chamado `.env`.
     -   Dentro deste arquivo, cole a seguinte linha, substituindo o valor pela chave que você recebeu por e-mail:
         ```env
-        REACT_APP_OMDB_API_KEY="c95fb1f4"
+        REACT_APP_OMDB_API_KEY="sua chave"
         ```
 
 5.  **Inicie a aplicação:**
