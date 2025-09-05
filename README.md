@@ -1,70 +1,91 @@
-# Getting Started with Create React App
+#Capa
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Filmes Pimenta 🌶️
 
-## Available Scripts
+Uma aplicação web moderna, construída com React, para buscar, explorar e salvar seus filmes favoritos.
 
-In the project directory, you can run:
+## 📝 Descrição
 
-### `npm start`
+**Filmes Pimenta** é uma interface web responsiva que consome a [OMDb API](https://www.omdbapi.com/) para apresentar um vasto catálogo de filmes. O projeto permite que os usuários pesquisem títulos dinamicamente, visualizem detalhes completos em um modal interativo e mantenham uma lista pessoal de filmes favoritos salva diretamente no navegador.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ✨ Funcionalidades Principais
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+-   **Busca Dinâmica:** Pesquise filmes em tempo real com sugestões que aparecem na página inicial.
+-   **Paginação:** Navegue facilmente por múltiplas páginas de resultados.
+-   **Detalhes do Filme:** Clique em um card para abrir um modal com informações completas, incluindo sinopse, elenco, diretor e avaliação do IMDb.
+-   **Favoritos:** Adicione ou remova filmes de uma lista de favoritos, que fica salva localmente no seu navegador (`localStorage`).
+-   **Roteamento:** Navegação fluida entre a página de Busca e a de Favoritos com o uso do React Router.
 
-### `npm test`
+## 🛠️ Tecnologias Utilizadas
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+-   **React:** Biblioteca principal para a construção da interface e gerenciamento de estado.
+-   **React Router (`react-router-dom`):** Para criar a navegação entre as páginas de Busca e Favoritos.
+-   **Axios:** Para realizar as requisições HTTP à OMDb API.
+-   **CSS Modules:** Para estilização escopada e organizada dos componentes.
+-   **Create React App:** Como base para a estrutura e scripts do projeto.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🚀 Configuração do Projeto
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Para executar o **Filmes Pimenta** em sua máquina local, siga os passos abaixo.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### ✅ Pré-requisitos
 
-### `npm run eject`
+-   [Node.js](https://nodejs.org/) (versão 18.x ou superior)
+-   [npm](https://www.npmjs.com/) ou [Yarn](https://yarnpkg.com/)
+-   Uma chave de API da **OMDb API**. Se você não tem uma, siga o guia abaixo.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🔑 Guia: Obtendo sua Chave da OMDb API
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+A chave é **obrigatória** para que o aplicativo possa buscar os dados dos filmes. O processo é gratuito.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1.  **Acesse o Site:** Vá para a página da [OMDb API](https://www.omdbapi.com/apikey.aspx).
+2.  **Preencha o Formulário:** Selecione o plano **"Free"**. Preencha seu e-mail, nome e sobrenome.
+3.  **Receba sua Chave por E-mail:** Após submeter o formulário, você receberá um e-mail com um link de ativação. Clique no link para verificar sua conta. Em seguida, outro e-mail será enviado contendo sua chave de API pessoal.
+4.  **Copie sua Chave:** Guarde esta chave para o próximo passo.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### ⚙️ Instalação e Execução
 
-## Learn More
+1.  **Clone o repositório:**
+    ```bash
+    git clone github.com:Tipimenta/Atividade5-prati.git
+    ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2.  **Acesse o diretório:**
+    ```bash
+    cd filmes-pimenta
+    ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3.  **Instale as dependências:**
+    ```bash
+    npm install
+    ```
 
-### Code Splitting
+4.  **Configure o arquivo de ambiente (`.env`):**
+    -   Na pasta raiz do projeto, crie um arquivo chamado `.env`.
+    -   Dentro deste arquivo, cole a seguinte linha, substituindo o valor pela chave que você recebeu por e-mail:
+        ```env
+        REACT_APP_OMDB_API_KEY="c95fb1f4"
+        ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+5.  **Inicie a aplicação:**
+    ```bash
+    npm start
+    ```
 
-### Analyzing the Bundle Size
+A aplicação estará disponível em `http://localhost:3000`.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
+## 📜 Scripts Disponíveis
 
-### Making a Progressive Web App
+-   `npm start`: Inicia a aplicação em modo de desenvolvimento.
+-   `npm build`: Gera a versão de produção da aplicação na pasta `build`.
+-   `npm test`: Roda os testes.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 👨‍💻 Autor
 
-### Advanced Configuration
+Desenvolvido por **Tiago Pimenta**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+-   **LinkedIn:** `https://linkedin.com/in/tipimenta/
+-   **GitHub:** `https://github.com/Tipimenta`

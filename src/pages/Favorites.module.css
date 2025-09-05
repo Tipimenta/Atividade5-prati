@@ -1,0 +1,18 @@
+.favoritesPage h2 {
+    border-bottom: 2px solid var(--color-accent);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.emptyMessage {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #aaa;
+    margin-top: 50px;
+}
+
+.moviesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
